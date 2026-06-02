@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAkFBMVEVHcEz////////////////////////9/f3///////////////////////////////8AAAAEBQX/+/P19fX/owD5+fn/9OT/2qa3t7fZ2dlFRkbv7+//sBv/u0qTk5M4ODhpamr/48H/w2skJSWoqamdnp7BwcH/6Mj/8Nn/yoHj4+PMzMz/05V7fHxUVVXFxsax0Hb5AAAAD3RSTlMAoquz6Cdx/Dj0AVx/xMG1dKA/AAABSElEQVQokW2TiZKCMAyG67WCulso0INyyQ3q+v5vt+nFjkqGGdL/a9I0kyJ08nY+/jB/6yGETl//SgK2LI5fCHnLQvRdUXRcHJ3goZ11ZZcG2tLWRW+QO+9hUAgft9IeWYdrvWyCMAzSyIoO/kJUKRKZKvoOq6YJe/j3axAn8xwdpXyuQiwF76qqWYW3R2PKXYGi1HesHmuRUGUQtrMUK1AqrQDxtgK50p7gFMoRr7BVWovxXOoUr1AfVfJbpcoNXKgryIiu9/0r5EYNqg6uWyRvTeh167nEbcoTTEZq4MiIbm4EppwIkzyOa6ohuWcGL0YGcs1Hm5Zl2X2kdgOhlGU1m2BpxmSo4zif2BWMTZBzGtmgxmRrtjOQrEEYwSrPBnl2Eun1XudZltdsoEbxDwid964MOI3SpbT9GUYeHS7fH+/B/7lA3B/AbTdy3QTUswAAAABJRU5ErkJggg==">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Amazon.com. Spend less. Smile more.</title>
+</head>
+<body>
+    <header class="hdr_mstr">
+        <div class="hdr_top">
+            <a href="#" class="lgo_wrp">
+                <div class="lgo_inr">
+                    <img src="assets/image/image.png" alt="amazon" width="110" height="36">
+                </div>
+            </a>
+            <div class="dlv_sec" id="dlv_btn">
+                <span class="dlv_lbl">Deliver to</span>
+                <div class="dlv_val">
+                    <svg width="11" height="14" viewBox="0 0 11 14" fill="#fff"><path d="M5.5 0C3.01 0 1 2.01 1 4.5 1 7.98 5.5 14 5.5 14S10 7.98 10 4.5C10 2.01 7.99 0 5.5 0zm0 6.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
+                    Switzerland
+                </div>
+            </div>
+            <div class="src_sec" id="src_sec">
+                <div class="src_wrp">
+                    <button class="src_cat_btn" id="cat_btn">
+                        <span id="cat_lbl">All</span> ▾
+                    </button>
+                    <ul class="cat_drp" id="cat_drp">
+                        <li class="cat_act" data-val="All Departments">All Departments</li>
+                        <li data-val="Arts & Crafts">Arts &amp; Crafts</li>
+                        <li data-val="Automotive">Automotive</li>
+                        <li data-val="Baby">Baby</li>
+                        <li data-val="Beauty & Personal Care">Beauty &amp; Personal Care</li>
+                        <li data-val="Books">Books</li>
+                        <li data-val="Boys' Fashion">Boys' Fashion</li>
+                        <li data-val="Computers">Computers</li>
+                        <li data-val="Deals">Deals</li>
+                        <li data-val="Digital Music">Digital Music</li>
+                        <li data-val="Electronics">Electronics</li>
+                        <li data-val="Girls' Fashion">Girls' Fashion</li>
+                        <li data-val="Health & Household">Health &amp; Household</li>
+                        <li data-val="Home & Kitchen">Home &amp; Kitchen</li>
+                        <li data-val="Industrial & Scientific">Industrial &amp; Scientific</li>
+                        <li data-val="Kindle Store">Kindle Store</li>
+                        <li data-val="Luggage">Luggage</li>
+                        <li data-val="Men's Fashion">Men's Fashion</li>
+                        <li data-val="Movies & TV">Movies &amp; TV</li>
+                        <li data-val="Music, CDs & Vinyl">Music, CDs &amp; Vinyl</li>
+                        <li data-val="Pet Supplies">Pet Supplies</li>
+                        <li data-val="Prime Video">Prime Video</li>
+                        <li data-val="Software">Software</li>
+                        <li data-val="Sports & Outdoors">Sports &amp; Outdoors</li>
+                        <li data-val="Tools & Home Improvement">Tools &amp; Home Improvement</li>
+                        <li data-val="Toys & Games">Toys &amp; Games</li>
+                        <li data-val="Video Games">Video Games</li>
+                        <li data-val="Women's Fashion">Women's Fashion</li>
+                    </ul>
+                    <input class="src_inp" type="text" placeholder="Search Amazon" id="src_inp"/>
+                    <button class="src_btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    </button>
+                </div>
+            </div>
+            <div class="lng_sec" id="lng_btn">
+                <div class="flag_us"></div>
+                <span class="lng_txt">EN</span>
+                <span class="lng_arr">▾</span>
+            </div>
+            <div class="lng_drp" id="lng_drp">
+                <h4>Change language</h4>
+                <label><input type="radio" name="lang" checked> English - EN</label>
+                <label><input type="radio" name="lang"> español - ES</label>
+                <label><input type="radio" name="lang"> العربية - AR</label>
+                <label><input type="radio" name="lang"> Deutsch - DE</label>
+                <label><input type="radio" name="lang"> עברית - HE</label>
+                <label><input type="radio" name="lang"> 한국어 - KO</label>
+                <label><input type="radio" name="lang"> português - PT</label>
+                <label><input type="radio" name="lang"> 中文 (简体) - ZH</label>
+                <label><input type="radio" name="lang"> 中文 (繁體) - ZH</label>
+                <hr>
+                <h4>Change currency</h4>
+                <label><input type="radio" name="cur" checked> € - EUR - Euro</label>
+                <label><input type="radio" name="cur"> $ - USD - US Dollar</label>
+                <a href="#">See all</a>
+                <div class="lng_ftr">
+                    <div class="flag_us" style="width:20px;height:14px"></div>
+                    <span>You are shopping on Amazon.com</span>
+                </div>
+                <br>
+                <a href="#">Change country/region.</a>
+            </div>
+            <div class="acc_sec" id="acc_btn">
+                <span class="acc_top">Hello, sign in</span>
+                <div class="acc_bot">Account &amp; Lists <span style="font-size:10px">▾</span></div>
+            </div>
+            <div class="acc_drp" id="acc_drp">
+                <div class="acc_drp_top">
+                    <button class="signin_btn">Sign in</button>
+                    <p>New customer? <a href="#">Start here.</a></p>
+                </div>
+                <div class="acc_drp_cols">
+                    <div class="acc_col">
+                        <h5>Your Lists</h5>
+                        <ul><li><a href="#">Create a List</a></li><li><a href="#">Find a List or Registry</a></li></ul>
+                    </div>
+                    <div class="acc_col">
+                        <h5>Your Account</h5>
+                        <ul><li><a href="#">Account</a></li><li><a href="#">Orders</a></li><li><a href="#">Recommendations</a></li><li><a href="#">Browsing History</a></li><li><a href="#">Your Shopping preferences</a></li><li><a href="#">Watchlist</a></li><li><a href="#">Video Purchases &amp; Rentals</a></li><li><a href="#">Kindle Unlimited</a></li><li><a href="#">Content &amp; Devices</a></li><li><a href="#">Subscribe &amp; Save Items</a></li><li><a href="#">Memberships &amp; Subscriptions</a></li><li><a href="#">Music Library</a></li></ul>
+                    </div>
+                </div>
+            </div>
+            <div class="ret_sec">
+                <span class="ret_top">Returns</span>
+                <span class="ret_bot">&amp; Orders</span>
+            </div>
+            <div class="crt_sec">
+                <div class="crt_wrp">
+                    <svg width="34" height="32" viewBox="0 0 34 32" fill="none"><path d="M2 3h3.5l4.2 15h16L29 8H9" stroke="#fff" stroke-width="2"/><circle cx="13" cy="28" r="2.2" fill="#fff"/><circle cx="25" cy="28" r="2.2" fill="#fff"/></svg>
+                    <div class="crt_cnt">0</div>
+                </div>
+                <span class="crt_lbl">Cart</span>
+            </div>
+        </div>
+        <nav class="nav_mstr">
+            <div class="nav_itm">&#9776; All</div>
+            <div class="nav_itm">Today's Deals</div>
+            <div class="nav_itm">Gift Cards</div>
+            <div class="nav_itm">Sell</div>
+            <div class="nav_itm">Prime Video</div>
+            <div class="nav_itm">Registry</div>
+            <div class="nav_itm">Customer Service</div>
+        </nav>
+    </header>
+
+    <div class="sldr_cont">
+        <div class="sldr_trck" id="sldr_trck">
+            <div class="sldr_itm"><img src="https://m.media-amazon.com/images/I/71qcoYgEhzL._SX3000_.jpg" alt="Slide 1"></div>
+            <div class="sldr_itm"><img src="https://m.media-amazon.com/images/I/71QcgptqadL._SX3000_.jpg" alt="Slide 2"></div>
+            <div class="sldr_itm"><img src="https://m.media-amazon.com/images/I/619geyiQI5L._SX3000_.jpg" alt="Slide 3"></div>
+            <div class="sldr_itm"><img src="https://m.media-amazon.com/images/I/61Yx5-N155L._SX3000_.jpg" alt="Slide 4"></div>
+        </div>
+        <button class="sldr_prev" id="sldr_prev"><i class='bx bx-chevron-left'></i></button>
+        <button class="sldr_next" id="sldr_next"><i class='bx bx-chevron-right'></i></button>
+        <div class="sldr_dots" id="sldr_dots"></div>
+    </div>
+
+    <div class="mdl_overlay" id="mdl_overlay">
+        <div class="mdl_box">
+            <button class="mdl_cls" id="mdl_cls">&#x2715;</button>
+            <h3>Choose your location</h3>
+            <p>Delivery options and delivery speeds may vary for different locations</p>
+            <button class="mdl_signin">Sign in to see your addresses</button>
+            <div class="mdl_div"><span></span><p>or enter a US zip code</p><span></span></div>
+            <div class="mdl_zip"><input type="text" placeholder=""><button>Apply</button></div>
+            <div class="mdl_div"><span></span><p>or ship outside the US</p><span></span></div>
+            <select><option>Choose</option><option>Switzerland</option><option>Germany</option><option>France</option><option>United Kingdom</option><option>Canada</option><option>Australia</option></select>
+            <button class="mdl_done">Done</button>
+        </div>
+    </div>
+
+    <div class="crds_sec">
+        <div class="crds_grid">
+            <div class="crd">
+                <div class="crd_img">
+                    <img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2026/Gaming_26/Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg" alt="Get your game on">
+                </div>
+                <div class="crd_cnt">
+                    <h3>Get your game on</h3>
+                    <a href="#" class="crd_link">Shop gaming →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Shop Fashion for less</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2022/SITE_FLIPS/SPR_22/GW/DQC/DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg"><span>Jeans under $50</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2022/SITE_FLIPS/SPR_22/GW/DQC/DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg"><span>Tops under $25</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2022/SITE_FLIPS/SPR_22/GW/DQC/DQC_APR_TBYB_W_DRESSES_1x._SY116_CB623353881_.jpg"><span>Dresses under $30</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2022/SITE_FLIPS/SPR_22/GW/DQC/DQC_APR_TBYB_W_SHOES_1x._SY116_CB624172947_.jpg"><span>Shoes under $50</span></div>
+                    </div>
+                    <a href="#" class="crd_link">See all deals →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>New home arrivals under $50</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/HomeLifestyle/HomeSummerFlip/Homepage/QuadCards/Home_Flip_Summer_2024_315_HP_NewArrivals_QuadCard_D_01_1x._SY116_CB555960040_.jpg"><span>Kitchen & Dining</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/HomeLifestyle/HomeSummerFlip/Homepage/QuadCards/Home_Flip_Summer_2024_316_HP_NewArrivals_QuadCard_D_02_1x._SY116_CB555960040_.jpg"><span>Home Improvement</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/HomeLifestyle/HomeSummerFlip/Homepage/QuadCards/Home_Flip_Summer_2024_317_HP_NewArrivals_QuadCard_D_03_1x._SY116_CB555960040_.jpg"><span>Décor</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/HomeLifestyle/HomeSummerFlip/Homepage/QuadCards/Home_Flip_Summer_2024_318_HP_NewArrivals_QuadCard_D_04_1x._SY116_CB555960040_.jpg"><span>Bedding & Bath</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Shop the latest from Home →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Grilling must-haves for Dads</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/melody/uploads/73c3b53e-c6d3-4529-acc7-c094a7b3415c_MuseDesktop372X232_1X/AIS_FDay_2026_Fday_17_Muse_Prod_melody_homepage_372x232_1X._SY116_CB780691204_.jpg"><span>Grilling pans</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/melody/uploads/380413df-d427-4e76-b7f1-a3db4c9cf21d_MuseDesktop372X232_1X/AIS_FDay_2026_Fday_19_Muse_Prod_melody_homepage_372x232_1X._SY116_CB780691203_.jpg"><span>Aprons</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/melody/uploads/28bb198d-e8f7-4931-8fba-b60bc420b160_MuseDesktop372X232_1X/AIS_FDay_2026_Fday_21_Muse_Prod_melody_homepage_372x232_1X._SY116_CB780689552_.jpg"><span>Grilling tools</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/melody/uploads/a7151629-3255-4f88-ad68-24120126b7d6_MuseDesktop372X232_1X/AIS_FDay_2026_Fday_23_Muse_Prod_melody_homepage_372x232_1X._SY116_CB780690303_.jpg"><span>Gloves</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Shop Father's Day gifts →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="crds_sec">
+        <div class="crds_grid">
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Top categories in Kitchen appliances</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://m.media-amazon.com/images/I/313wAT6Iy2L._SY160_.jpg"><span>Cooker</span></div>
+                        <div class="min_itm"><img src="https://m.media-amazon.com/images/I/21W7-lndINL._SY75_.jpg"><span>Coffee</span></div>
+                        <div class="min_itm"><img src="https://m.media-amazon.com/images/I/21B-NkA9p-L._SY75_.jpg"><span>Pots and Pans</span></div>
+                        <div class="min_itm"><img src="https://m.media-amazon.com/images/I/217GQ1a2QzL._SY75_.jpg"><span>Kettles</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Explore all products in Kitchen →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Shop Father's Day deals</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/melody/uploads/46cb4ac0-8a61-4c67-ad3a-af38c872fa0b_MuseDesktop372X232_1X/AIS_FDay_2026_02_Fday_01_Muse_Prod_melody_homepage_372x232_1X._SY116_CB780692195_.jpg"><span>Apparel</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/melody/uploads/b9e49983-f8cd-4465-beeb-8be7196e4330_MuseDesktop372X232_1X/AIS_FDay_2026_02_Fday_03_Muse_Prod_melody_homepage_372x232_1X._SY116_CB780692223_.jpg"><span>Personal Care</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/melody/uploads/2be71446-8423-4b03-bb3c-312de651f33d_MuseDesktop372X232_1X/AIS_FDay_2026_02_Fday_07_Muse_Prod_melody_homepage_372x232_1X._SY116_CB780692172_.jpg"><span>Tech</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/melody/uploads/09cdd1da-3c1e-4815-8ece-ae46297b5033_MuseDesktop372X232_1X/AIS_FDay_2026_02_Fday_05_Muse_Prod_melody_homepage_372x232_1X._SY116_CB780692213_.jpg"><span>Shoes</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Explore more gifts →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Fashion trends you like</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2023/LuxuryStores/Spring-23/GW/Quad_Cards/Spring/LSS23_SPRING_DT_CAT_CARD_2_x1._SY116_CB595261253_.jpg"><span>Dresses</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2023/LuxuryStores/Spring-23/GW/Quad_Cards/Spring/LSS23_SPRING_DT_CAT_CARD_3_x1._SY116_CB595261253_.jpg"><span>Knits</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2023/LuxuryStores/Spring-23/GW/Quad_Cards/Spring/LSS23_SPRING_DT_CAT_CARD_1_x1._SY116_CB595261253_.jpg"><span>Jackets</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2023/LuxuryStores/Spring-23/GW/Quad_Cards/Spring/LSS23_SPRING_DT_CAT_CARD_4_x1._SY116_CB595261253_.jpg"><span>Jewelry</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Explore more →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Easy updates for elevated spaces</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/img18/home/2023/Q2/Homepage/2023Q2_GW_EE_LaundryLuxe_D_Quad_186x116._SY116_CB594237035_.jpg"><span>Baskets & hampers</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/img18/home/2023/Q2/Homepage/2023Q2_GW_EE_Kitchen_D_Quad_186x116._SY116_CB594237035_.jpg"><span>Hardware</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/img18/home/2023/Q2/Homepage/2023Q2_GW_EE_AccentFurniture_D_Quad_186x116._SY116_CB594237035_.jpg"><span>Accent furniture</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/img18/home/2023/Q2/Homepage/2023Q2_GW_EE_Hallway_D_Quad_186x116._SY116_CB594237035_.jpg"><span>Wallpaper & paint</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Shop home products →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="crds_sec">
+        <div class="crds_grid">
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Toys for all ages</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/RideOn._SY116_CB545223412_.jpg"><span>Ride on's</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/BuildingConstruction._SY116_CB545223412_.jpg"><span>Building & construction</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/DollDoll_House._SY116_CB545223412_.jpg"><span>Dolls & Doll Houses</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/SwimmingPool._SY116_CB545223412_.jpg"><span>Swimming pools</span></div>
+                    </div>
+                    <a href="#" class="crd_link">See all →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Have more fun with family</h3>
+                    <div class="min_grid min_grid2">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Playground_sets._SY116_CB558654384_.jpg"><span>Outdoor Play Sets</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_STEM_toys_or_learning_toys._SY116_CB558654384_.jpg"><span>Learning Toys</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Action_figure._SY116_CB558654384_.jpg"><span>Action Figures</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Pretend_Play_Toys._SY116_CB558654384_.jpg"><span>Pretend Play Toys</span></div>
+                    </div>
+                    <a href="#" class="crd_link">See more →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Deals on top categories</h3>
+                    <div class="min_grid min_grid3">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Books._SY116_CB549022351_.jpg"><span>Books</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Fashion._SY116_CB549022351_.jpg"><span>Pretend Play Toys</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Desktops._SY116_CB549022351_.jpg"><span>Pretend Play Toys</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/melody/uploads/380413df-d427-4e76-b7f1-a3db4c9cf21d_MuseDesktop372X232_1X/AIS_FDay_2026_Fday_19_Muse_Prod_melody_homepage_372x232_1X._SY116_CB780691203_.jpg"><span>Pretend Play Toys</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2023/LuxuryStores/Spring-23/GW/Quad_Cards/Spring/LSS23_SPRING_DT_CAT_CARD_2_x1._SY116_CB595261253_.jpg"><span>Pretend Play Toys</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Beauty._SY116_CB549022351_.jpg"><span>Pretend Play Toys</span></div>
+                    </div>
+                    <a href="#" class="crd_link">See more →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Gaming merchandise</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2021/June/Fuji_Quad_Apparel_1x._SY116_CB667159060_.jpg"><span>Apparel</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2021/June/Fuji_Quad_Figure_1x._SY116_CB667159060_.jpg"><span>Action figures</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2021/June/Fuji_Quad_Hat_1x._SY116_CB667159060_.jpg"><span>Hats</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Fuji/2021/June/Fuji_Quad_Mug_1x._SY116_CB667159063_.jpg"><span>Mugs</span></div>
+                    </div>
+                    <a href="#" class="crd_link">See more →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="crds_sec">
+        <div class="crds_grid">
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Level up your beauty routine</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Make-up._SY116_CB558654384_.jpg"><span>Makeup</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Brushes._SY116_CB558654384_.jpg"><span>Brushes</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Sponges._SY116_CB558654384_.jpg"><span>Sponges</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Mirrors._SY116_CB558654384_.jpg"><span>Mirrors</span></div>
+                    </div>
+                    <a href="#" class="crd_link">See more →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Gear up to get fit</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Clothing._SY116_CB549022351_.jpg"><span>Clothing</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Trackers._SY116_CB549022351_.jpg"><span>Trackers</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Equipment._SY116_CB549022351_.jpg"><span>Equipment</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Deals_Fitness._SY116_CB549022351_.jpg"><span>Deals</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Discover more →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Level up your gaming</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/CE/GamingWeek24/Homepage/DQC/CE24_SUM_GW_DQC_NW_GamingWeek_PC_v2_1x._SY116_CB558844445_.jpg"><span>PC gaming</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/CE/GamingWeek24/Homepage/DQC/CE24_SUM_GW_DQC_NE_GamingWeek_Xbox_v2_1x._SY116_CB558844445_.jpg"><span>Xbox</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/CE/GamingWeek24/Homepage/DQC/CE24_SUM_GW_DQC_SW_GamingWeek_Sony_v2_1x._SY116_CB558844445_.jpg"><span>PlayStation</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2024/CE/GamingWeek24/Homepage/DQC/CE24_SUM_GW_DQC_SE_GamingWeek_Nintendo_v2_1x._SY116_CB558844445_.jpg"><span>Nintendo Switch</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Shop the latest in gaming →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Level up your PC here</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Laptop._SY116_CB549022351_.jpg"><span>Laptops</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_PC._SY116_CB549022351_.jpg"><span>PCs</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Hard_Drives._SY116_CB549022351_.jpg"><span>Hard Drives</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2025/Q1DefectReduction/Fuji_Defect_Reduction_1x_Monitors._SY116_CB549022351_.jpg"><span>Monitors</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Discover more →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="crds_sec">
+        <div class="crds_grid">
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Most-loved watches</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/WomenWatches_1x._SY116_CB564394432_.jpg"><span>Women</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/MenWatches_1x._SY116_CB564394432_.jpg"><span>Men</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/GirlWatches_1x._SY116_CB564394432_.jpg"><span>Girls</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Aug/BoyWatches_1x._SY116_CB564394432_.jpg"><span>Boys</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Shop now →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Finds for Home</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Kitchen._SY116_CB558654384_.jpg"><span>Kitchen</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Home_decor._SY116_CB558654384_.jpg"><span>Home Decor</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Dining._SY116_CB558654384_.jpg"><span>Dining</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/DskBTFQuadCards/Fuji_BTF_Quad_Cards_1x_Smart_home._SY116_CB558654384_.jpg"><span>Smart Home</span></div>
+                    </div>
+                    <a href="#" class="crd_link">See more →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Home & Kitchen essentials</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/Coffee_Machine._SY116_CB545166645_.jpg"><span>Coffee Machines</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/Multi-Cooker_1x._SY116_CB545166645_.jpg"><span>Smart Home</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/VaccumCleaner_1x._SY116_CB545166645_.jpg"><span>Vacuum Cleaner</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAUOct2024/Iron_1x._SY116_CB545166645_.jpg"><span>Shop now</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Shop now →</a>
+                </div>
+            </div>
+            <div class="crd crd_wth_grid">
+                <div class="crd_cnt">
+                    <h3>Explore more in Sports</h3>
+                    <div class="min_grid">
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/Cycling_1X._SY116_CB563192628_.jpg"><span>Cycling</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/Running_1X._SY116_CB563192628_.jpg"><span>Running</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/ExerciseAndFitness_1X._SY116_CB563192628_.jpg"><span>Exercise & Fitness</span></div>
+                        <div class="min_itm"><img src="https://images-na.ssl-images-amazon.com/images/G/01/AmazonExports/Events/2024/BAU2024Sept/Golf_1X._SY116_CB563192628_.jpg"><span>Golf</span></div>
+                    </div>
+                    <a href="#" class="crd_link">Explore more →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bks_sec">
+        <div class="bks_hdr">
+            <h2>Best Sellers in Books</h2>
+            <a href="#" class="bks_all">See all →</a>
+        </div>
+        <div class="bks_sldr">
+            <button class="bks_prev" id="bks_prev"><i class='bx bx-chevron-left'></i></button>
+            <div class="bks_trck_wrap">
+                <div class="bks_trck" id="bks_trck"></div>
+            </div>
+            <button class="bks_next" id="bks_next"><i class='bx bx-chevron-right'></i></button>
+        </div>
+        <div class="bks_dots" id="bks_dots"></div>
+    </div>
+
+    <div class="bks_sec top_sellers">
+        <div class="bks_hdr">
+            <h2>Top Sellers in Books for you</h2>
+            <a href="#" class="bks_all">See all →</a>
+        </div>
+        <div class="bks_sldr">
+            <button class="bks_prev" id="top_prev"><i class='bx bx-chevron-left'></i></button>
+            <div class="bks_trck_wrap">
+                <div class="bks_trck" id="top_trck"></div>
+            </div>
+            <button class="bks_next" id="top_next"><i class='bx bx-chevron-right'></i></button>
+        </div>
+        <div class="bks_dots" id="top_dots"></div>
+    </div>
+
+    <div class="rec_sec">
+        <div class="rec_card">
+            <div class="rec_div"></div>
+            <div class="rec_cnt">
+                <p class="rec_txt">See personalized recommendations</p>
+                <button class="rec_btn">Sign in</button>
+                <p class="rec_new">New customer? <a href="#">Start here.</a></p>
+            </div>
+            <div class="rec_div"></div>
+        </div>
+    </div>
+
+    <footer class="ftr_mstr">
+        <div class="ftr_top">
+            <a href="#">Back to top</a>
+        </div>
+        <div class="ftr_lang_bar">
+            <div class="ftr_lang_grp">
+                <select class="ftr_sel"><option>English</option><option>Español</option><option>Deutsch</option></select>
+                <select class="ftr_sel"><option>EUR - Euro</option><option>USD - Dollar</option></select>
+                <select class="ftr_sel"><option>United States</option><option>Germany</option><option>France</option></select>
+            </div>
+        </div>
+        <div class="ftr_logo">
+            <img src="assets/image/image.png" alt="Amazon">
+        </div>
+        <div class="ftr_links">
+            <div class="ftr_col">
+                <h4>Get to Know Us</h4>
+                <ul><li><a href="#">Careers</a></li><li><a href="#">Blog</a></li><li><a href="#">About Amazon</a></li><li><a href="#">Investor Relations</a></li><li><a href="#">Amazon Devices</a></li><li><a href="#">Amazon Science</a></li></ul>
+            </div>
+            <div class="ftr_col">
+                <h4>Make Money with Us</h4>
+                <ul><li><a href="#">Sell products on Amazon</a></li><li><a href="#">Sell on Amazon Business</a></li><li><a href="#">Sell apps on Amazon</a></li><li><a href="#">Become an Affiliate</a></li><li><a href="#">Advertise Your Products</a></li><li><a href="#">Self-Publish with Us</a></li><li><a href="#">Host an Amazon Hub</a></li><li><a href="#" class="see_more">› See More Make Money with Us</a></li></ul>
+            </div>
+            <div class="ftr_col">
+                <h4>Amazon Payment Products</h4>
+                <ul><li><a href="#">Amazon Business Card</a></li><li><a href="#">Shop with Points</a></li><li><a href="#">Reload Your Balance</a></li><li><a href="#">Amazon Currency Converter</a></li></ul>
+            </div>
+            <div class="ftr_col">
+                <h4>Let Us Help You</h4>
+                <ul><li><a href="#">Amazon and COVID-19</a></li><li><a href="#">Your Account</a></li><li><a href="#">Your Orders</a></li><li><a href="#">Shipping Rates & Policies</a></li><li><a href="#">Returns & Replacements</a></li><li><a href="#">Manage Your Content and Devices</a></li><li><a href="#">Help</a></li></ul>
+            </div>
+        </div>
+        <div class="ftr_svcs">
+            <div class="svc_itm"><a href="#"><strong>Amazon Music</strong><span>Stream millions of songs</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Amazon Ads</strong><span>Reach customers wherever they spend their time</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Amazon Business</strong><span>Everything For Your Business</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>IMDbPro</strong><span>Get Info - Entertainment Professionals Need</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Kindle Direct Publishing</strong><span>Indie Digital & Print Publishing Made Easy</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>eero WiFi</strong><span>Stream 4K Video in Every Room</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Amazon Global</strong><span>Ship Orders Internationally</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Amazon Web Services</strong><span>Scalable Cloud Computing Services</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Prime Video Direct</strong><span>Video Distribution Made Easy</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Blink</strong><span>Smart Security for Every Home</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>AbeBooks</strong><span>Books, art & collectibles</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Audible</strong><span>Listen to Books & Original Audio Performances</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Shopbop</strong><span>Designer Fashion Brands</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Neighbors App</strong><span>Real-Time Crime & Safety Alerts</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>ACX</strong><span>Audiobook Publishing Made Easy</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Box Office Mojo</strong><span>Find Movie Box Office Data</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Woot!</strong><span>Deals and Shenanigans</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>PillPack</strong><span>Pharmacy Simplified</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Sell on Amazon</strong><span>Start a Selling Account</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Goodreads</strong><span>Book reviews & recommendations</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Zappos</strong><span>Shoes & Clothing</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Ring</strong><span>Smart Home Security Systems</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>Veeqo</strong><span>Shipping Software Inventory Management</span></a></div>
+            <div class="svc_itm"><a href="#"><strong>IMDb</strong><span>Movies, TV & Celebrities</span></a></div>
+        </div>
+        <div class="ftr_legal">
+            <ul class="legal_links"><li><a href="#">Conditions of Use</a></li><li><a href="#">Privacy Notice</a></li><li><a href="#">Consumer Health Data Privacy Disclosure</a></li><li><a href="#">Your Ads Privacy Choices</a></li></ul>
+            <div class="ftr_copy">© 1996-2026, Amazon.com, Inc. or its affiliates</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
